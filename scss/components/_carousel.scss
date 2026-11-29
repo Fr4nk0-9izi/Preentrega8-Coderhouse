@@ -1,0 +1,42 @@
+@use "../utilities/variables" as *;
+    .carousel-content {
+        padding: 2rem 4.5rem;
+        border-radius: 0.5rem;
+        text-align: center;
+        min-height: 40vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        h3 {
+            color: $color-secondary;
+            font-size: 1.4rem;
+        }
+
+        p {
+            color: $color-text-main;
+            margin: 1rem 2rem;
+            line-height: 1.6;
+        }
+    }
+
+    // Flechas de navegación lateral (Bootstrap)
+    .carousel-control-prev-icon {
+        position: relative;
+        left: -20px;
+        width: 2rem;
+    }
+
+    .carousel-control-next-icon {
+        position: relative;
+        right: -20px;
+        width: 2rem;
+    }
+
+    // Indicadores inferiores (puntitos)
+    .carousel-indicators [data-bs-target] {
+        background-color: $color-secondary;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+    }
