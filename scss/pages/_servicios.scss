@@ -1,5 +1,6 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
+@use "../base/placeholders" as *;
 
 // Contenedor general de servicios centrado y con ancho máximo
 .seccion-servicios {
@@ -18,7 +19,7 @@
 
 // Tarjeta individual para servicios
 .card-servicios {
-    border-radius: 0.5rem;
+    @extend %radio-base;
     padding: 1.5rem;
 
     // Contenedor de la imagen dentro de la tarjeta de servicio
@@ -42,7 +43,6 @@
 
   .card-servicios {
     width: 100%;
-    border-radius: 0.8rem;
     padding: 2rem;
     display: flex;
     flex-direction: column;
