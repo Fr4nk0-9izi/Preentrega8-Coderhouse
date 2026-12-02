@@ -1,3 +1,4 @@
+@use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
 // Grilla principal de index.html en una columna para vista mobile-first
@@ -23,6 +24,14 @@
         align-items: center;
         text-align: center;
     }
+}
+
+.link-destacado {
+  display: inline-block;
+  color: $color-secondary;
+  text-decoration: none;
+
+  @include efecto-enlace-suave($color-text-main, 4px);
 }
 
 /* --- BREAKPOINT DESKTOP (1024px) --- */

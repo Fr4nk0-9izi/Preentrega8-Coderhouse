@@ -1,4 +1,6 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+@use "../base/placeholders" as *;
 
 // Contenedor principal del pie de página en grilla de una columna centrada
 footer {
@@ -7,18 +9,15 @@ footer {
     justify-items: center;
     padding: 2rem 1rem;
     background-color: $color-box-bg2;
-    border-radius: 0.5rem;
+    @extend %radio-base;
     margin: 1rem;
+}
+// Enlaces dentro del footer y su estado al pasar el cursor
+.footer-link {
+  color: $color-gradient-light;
+  text-decoration: underline;
 
-    // Enlaces dentro del footer y su estado al pasar el cursor
-    a {
-        color: $color-secondary;
-        text-decoration: underline;
-
-        &:hover {
-            color: $color-gradient-dark;
-        }
-    }
+  @include efecto-enlace-suave($color-h1);
 }
 
 // Distribución en columna para móviles con separación entre bloques
